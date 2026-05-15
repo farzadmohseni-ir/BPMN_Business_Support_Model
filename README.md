@@ -50,3 +50,18 @@ Designing the **BPMN** model of a process performing at least two business activ
 
 - ✅ Identify at least three titles as supporting activities related to the business activity  
 - ✅ Design the **BPMN** model for at least the business activity related to the supporting activities  
+
+---
+
+## 📷 BPMN Diagrams
+
+### فروش آنلاین پلتفرم پرداخت آنلاین کسب‌وکار به کسب‌وکار به مصرف‌کننده
+![Diagram 1](https://github.com/farzadmohseni-ir/BPMN_Business_Support_Model/blob/main/Answer_Q2/10/10.png)
+
+### فروش آنلاین خدمات اجاره‌دهی ماشین‌آلات صنعتی مصرف‌کننده به کسب‌وکار
+![KYC Compliance 1](https://github.com/farzadmohseni-ir/BPMN_Business_Support_Model/blob/main/Answer_Q2/20/20.png)
+
+### فرایند احراز هویت و بررسی‌های قانونی (KYC - Compliance)
+![KYC Compliance 2](https://github.com/farzadmohseni-ir/BPMN_Business_Support_Model/blob/main/Answer_Q2/BPMN%20Business%20Support%20Design/%D9%81%D8%B1%D8%A7%DB%8C%D9%86%D8%AF%20%D8%A7%D8%AD%D8%B1%D8%A7%D8%B2%20%D9%87%D9%88%DB%8C%D8%AA%20%D9%88%20%D8%A8%D8%B1%D8%B1%D8%B3%DB%8C%E2%80%8C%D9%87%D8%A7%DB%8C%20%D9%82%D8%A7%D9%86%D9%88%D9%86%DB%8C%20(KYC%20-%20Compliance).png)
+
+---

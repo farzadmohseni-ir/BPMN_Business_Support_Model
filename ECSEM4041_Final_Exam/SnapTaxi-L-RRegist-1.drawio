@@ -1,0 +1,249 @@
+<mxfile host="Electron" modified="2026-02-01T17:09:45.708Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/24.6.4 Chrome/124.0.6367.207 Electron/30.0.6 Safari/537.36" version="24.6.4" etag="PEjGJje1b2V2KiW7uwoG" type="device">
+  <diagram name="Driver Registration Process" id="driver-reg-process">
+    <mxGraphModel dx="1036" dy="614" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2000" pageHeight="1400" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="pool_driver" value="حوضچه راننده" style="swimlane;whiteSpace=wrap;html=1;startSize=30;fillColor=#ffe6cc;strokeColor=#d79b00;horizontal=0;swimlaneLine=1;" parent="1" vertex="1">
+          <mxGeometry x="40" y="40" width="1920" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="lane_drv_human" value="راننده" style="swimlane;whiteSpace=wrap;html=1;startSize=30;fillColor=#e1d5e7;strokeColor=#9673a6;horizontal=0;swimlaneLine=0;" parent="pool_driver" vertex="1">
+          <mxGeometry x="30" width="1890" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="start_drv" value="شروع" style="ellipse;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#ffffff;" parent="lane_drv_human" vertex="1">
+          <mxGeometry x="60" y="45" width="60" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="task2" value="۲. ورود شماره موبایل" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="lane_drv_human" vertex="1">
+          <mxGeometry x="160" y="35" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="task5" value="۵. ورود کد تایید" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="lane_drv_human" vertex="1">
+          <mxGeometry x="492" y="35" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="task8" value="۸. ورود اطلاعات هویتی" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="lane_drv_human" vertex="1">
+          <mxGeometry x="800" y="35" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="task16" value="۱۶. اصلاح مدارک" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="lane_drv_human" vertex="1">
+          <mxGeometry x="1280" y="35" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="end_drv_fail" value="پایان (رد)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#ffffff;" parent="lane_drv_human" vertex="1">
+          <mxGeometry x="1810" y="45" width="60" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="end_drv_success" value="پایان (موفق)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;fontColor=#ffffff;" parent="lane_drv_human" vertex="1">
+          <mxGeometry x="1760" y="95" width="60" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lane_drv_app" value="اپلیکیشن موبایل راننده" style="swimlane;whiteSpace=wrap;html=1;startSize=30;fillColor=#d5e8d4;strokeColor=#82b366;horizontal=0;swimlaneLine=0;" parent="pool_driver" vertex="1">
+          <mxGeometry x="30" y="150" width="1890" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="task10" value="۱۰. آپلود مدارک" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="lane_drv_app" vertex="1">
+          <mxGeometry x="960" y="20" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="task21" value="۲۱. ورود به پنل راننده" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="lane_drv_app" vertex="1">
+          <mxGeometry x="1600" y="20" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="pool_system" value="سیستم اصلی" style="swimlane;whiteSpace=wrap;html=1;startSize=30;fillColor=#f5f5f5;strokeColor=#666666;horizontal=0;swimlaneLine=1;" parent="1" vertex="1">
+          <mxGeometry x="40" y="340" width="1920" height="500" as="geometry" />
+        </mxCell>
+        <mxCell id="lane_sys_api" value="API Gateway" style="swimlane;whiteSpace=wrap;html=1;startSize=20;fillColor=#f5f5f5;strokeColor=#666666;horizontal=0;swimlaneLine=0;" parent="pool_system" vertex="1">
+          <mxGeometry x="30" y="30" width="1890" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="task3" value="۳. ارسال درخواست کد تایید" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" parent="lane_sys_api" vertex="1">
+          <mxGeometry x="320" y="10" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lane_sys_user" value="User Service" style="swimlane;whiteSpace=wrap;html=1;startSize=20;fillColor=#f5f5f5;strokeColor=#666666;horizontal=0;swimlaneLine=0;" parent="pool_system" vertex="1">
+          <mxGeometry x="30" y="90" width="1890" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="task6" value="۶. بررسی صحت کد تایید" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" parent="lane_sys_user" vertex="1">
+          <mxGeometry x="492" y="19" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="task7" value="۷. درخواست اطلاعات هویتی" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" parent="lane_sys_user" vertex="1">
+          <mxGeometry x="652" y="19" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="task9" value="۹. اعتبارسنجی هویت (ثنا)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" parent="lane_sys_user" vertex="1">
+          <mxGeometry x="812" y="19" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="task18" value="۱۸. ایجاد پروفایل راننده" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" parent="lane_sys_user" vertex="1">
+          <mxGeometry x="1440" y="10" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lane_sys_doc" value="Doc Service" style="swimlane;whiteSpace=wrap;html=1;startSize=20;fillColor=#f5f5f5;strokeColor=#666666;horizontal=0;swimlaneLine=0;" parent="pool_system" vertex="1">
+          <mxGeometry x="30" y="170" width="1890" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="task11" value="۱۱. دریافت و بررسی مدارک" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" parent="lane_sys_doc" vertex="1">
+          <mxGeometry x="960" y="10" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="task13" value="۱۳. استعلام وضعیت گواهینامه" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" parent="lane_sys_doc" vertex="1">
+          <mxGeometry x="1120" y="10" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="gateway14" value="X" style="strokeWidth=2;html=1;verticalAlign=bottom;labelPosition=right;verticalLabelPosition=middle;strokeColor=#000000;" parent="lane_sys_doc" vertex="1">
+          <mxGeometry x="1280" y="10" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lane_sys_sec" value="Security Service" style="swimlane;whiteSpace=wrap;html=1;startSize=20;fillColor=#f5f5f5;strokeColor=#666666;horizontal=0;swimlaneLine=0;" parent="pool_system" vertex="1">
+          <mxGeometry x="30" y="250" width="1890" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="task12" value="۱۲. استعلام سوءپیشینه" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" parent="lane_sys_sec" vertex="1">
+          <mxGeometry x="960" y="10" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lane_sys_notif" value="Notification Service" style="swimlane;whiteSpace=wrap;html=1;startSize=20;fillColor=#f5f5f5;strokeColor=#666666;horizontal=0;swimlaneLine=0;" parent="pool_system" vertex="1">
+          <mxGeometry x="30" y="310" width="1890" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="task20" value="۲۰. اطلاع‌رسانی رد درخواست" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" parent="lane_sys_notif" vertex="1">
+          <mxGeometry x="1600" y="10" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lane_sys_auth" value="Auth Service" style="swimlane;whiteSpace=wrap;html=1;startSize=20;fillColor=#f5f5f5;strokeColor=#666666;horizontal=0;swimlaneLine=0;" parent="pool_system" vertex="1">
+          <mxGeometry x="30" y="370" width="1890" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="task19" value="۱۹. تولید توکن دسترسی" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" parent="lane_sys_auth" vertex="1">
+          <mxGeometry x="1600" y="10" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lane_sys_pay" value="Payment Service" style="swimlane;whiteSpace=wrap;html=1;startSize=20;fillColor=#f5f5f5;strokeColor=#666666;horizontal=0;swimlaneLine=0;" parent="pool_system" vertex="1">
+          <mxGeometry x="30" y="430" width="1890" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="task15_pay" value="۱۵. درخواست تکمیل بانکی" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;" parent="lane_sys_pay" vertex="1">
+          <mxGeometry x="1300" y="10" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="f15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="pool_system" source="gateway14" target="task15_pay" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1380" y="225" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1400" y="210" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pool_ext" value="بازیگران خارجی و زیرساخت" style="swimlane;whiteSpace=wrap;html=1;startSize=30;fillColor=#fff2cc;strokeColor=#d6b656;horizontal=0;swimlaneLine=1;" parent="1" vertex="1">
+          <mxGeometry x="40" y="840" width="1920" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="lane_ext_sms" value="SMS Gateway" style="swimlane;whiteSpace=wrap;html=1;startSize=20;fillColor=#fff2cc;strokeColor=#d6b656;horizontal=0;swimlaneLine=0;" parent="pool_ext" vertex="1">
+          <mxGeometry x="30" y="30" width="1890" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="task4" value="۴. ارسال پیامک کد تایید" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="lane_ext_sms" vertex="1">
+          <mxGeometry x="320" y="10" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lane_ext_db" value="Database" style="swimlane;whiteSpace=wrap;html=1;startSize=20;fillColor=#fff2cc;strokeColor=#d6b656;horizontal=0;swimlaneLine=0;" parent="pool_ext" vertex="1">
+          <mxGeometry x="30" y="90" width="1890" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="task17" value="۱۷. ثبت مشخصات خودرو" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="lane_ext_db" vertex="1">
+          <mxGeometry x="1440" y="10" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="f1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="start_drv" target="task2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;" parent="1" source="task2" target="task3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;" parent="1" source="task3" target="task4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;dashed=1;" parent="1" source="task4" target="task5" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="540" y="900" />
+              <mxPoint x="540" y="105" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;" parent="1" source="task5" target="task6" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="task6" target="task7" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;dashed=1;" parent="1" source="task7" target="task8" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="780" y="290" />
+              <mxPoint x="900" y="290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;" parent="1" source="task8" target="task9" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;" parent="1" source="task9" target="task10" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1070" y="469" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;" parent="1" source="task10" target="task11" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="task11" target="task12" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="task11" target="task13" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="task12" target="gateway14" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1180" y="620" />
+              <mxPoint x="1180" y="580" />
+              <mxPoint x="1300" y="580" />
+              <mxPoint x="1300" y="550" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="task13" target="gateway14" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;dashed=1;" parent="1" source="gateway14" target="task16" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1420" y="565" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="1390" y="550" />
+              <mxPoint x="1420" y="550" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;" parent="1" source="task16" target="task10" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1100" y="110" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;dashed=1;" parent="1" source="gateway14" target="task17" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1360" y="960" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;" parent="1" source="task17" target="task18" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="task18" target="task19" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1630" y="740" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;" parent="1" source="task19" target="task21" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1830" y="740" />
+              <mxPoint x="1830" y="495" />
+              <mxPoint x="1740" y="495" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="task21" target="end_drv_success" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="task20" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1470" y="550" />
+              <mxPoint x="1470" y="680" />
+            </Array>
+            <mxPoint x="1390" y="550" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;" parent="1" source="task20" target="end_drv_fail" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
